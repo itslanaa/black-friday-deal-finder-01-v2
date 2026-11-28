@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealTruth Friday — 44 Black Friday deals, checked 27–29 Nov 2026</title>
+<meta name="description" content="44 Black Friday and Cyber Monday deals with sale price, usual price, discount, verdict and check time for every deal.">
+<link rel="stylesheet" href="styles.css">
+<script src="deals.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="brand"><span class="mark">✓</span> DealTruth <b>Friday</b></div>
+    <p class="tag">44 real deals, checked 27–29 Nov 2026. No inflated prices.</p>
+    <p class="stats"><b>44 deals</b> · <b>7 stores</b> · <b>8 categories</b> · <b>18 new lows</b> · Prices in USD</p>
+  </div>
+</header>
+
+<main>
+  <section class="legend" aria-label="What the verdicts mean">
+    <span><i class="b new">NEW LOW</i> lowest price ever recorded</span>
+    <span><i class="b strong">STRONG</i> deep cut vs the real street price</span>
+    <span><i class="b fair">FAIR</i> a real cut, ordinary or small in dollars</span>
+    <span><i class="b weak">WEAK</i> headline % inflated, or no price cut</span>
+  </section>
+
+  <section aria-label="Best deals first">
+    <h2>Best deals first — 3 new lows to grab first</h2>
+    <div id="heroRow" class="heroes"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <input id="searchBox" type="search" placeholder="Search a product, e.g. airpods" aria-label="Search deals">
+    <div id="catChips" class="chips"></div>
+    <div class="sels">
+      <label>Store <select id="storeSel"></select></label>
+      <label>Min discount <select id="minSel">
+        <option value="0">Any</option><option value="20">20%+</option>
+        <option value="40">40%+</option><option value="50">50%+</option>
+      </select></label>
+      <label>Verdict <select id="verdictSel">
+        <option value="">All verdicts</option><option value="NEW">New low</option>
+        <option value="STRONG">Strong</option><option value="FAIR">Fair</option>
+        <option value="WEAK">Weak</option>
+      </select></label>
+      <label>Sort <select id="sortSel">
+        <option value="best">Best deal first</option>
+        <option value="saved">Biggest $ saved</option>
+        <option value="pct">Biggest % off</option>
+        <option value="price">Lowest price</option>
+      </select></label>
+    </div>
+    <p id="countLine" class="count">Showing 44 of 44 deals</p>
+  </section>
+
+  <section aria-label="All deals">
+    <div id="grid" class="grid"></div>
+    <p id="emptyNote" class="empty" hidden>No deals match those filters. Clear the search or lower the minimum discount.</p>
+  </section>
+
+  <section aria-label="Same product, different stores">
+    <h2>Same product, different stores</h2>
+    <p class="sub">The cheapest cell in each row is marked. A gift card is not a price cut.</p>
+    <div class="tablewrap"><table id="compareTable">
+      <thead><tr><th>Product</th><th>Amazon</th><th>Walmart</th><th>Best Buy</th><th>Target</th><th>Apple Store</th></tr></thead>
+      <tbody id="compareBody"></tbody>
+    </table></div>
+  </section>
+
+  <section class="method" aria-label="How we checked">
+    <h2>How we checked</h2>
+    <ol>
+      <li><b>Open the store page.</b> Every price was read at the named store or in a dated deals report that names the store.</li>
+      <li><b>Write down both prices and the time.</b> Sale price, usual price and the check day sit on every card.</li>
+      <li><b>Compare with the street price.</b> A % off a list price nobody pays is not a deal. Two cards on this page are labelled WEAK on purpose, to show the test is real.</li>
+    </ol>
+    <p class="fine">Prices move on Black Friday. Check the price at checkout; every link goes to the store. Deals end 29–30 Nov 2026 depending on the store. All prices checked 27–29 Nov 2026.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DealTruth Friday — an independent deal finder. Not affiliated with any store. Store names are used only to say where a price was checked.</p>
+  <p>44 deals · Amazon, Best Buy, Walmart, Target, Costco, LEGO.com, Apple Store · Checked 27–29 Nov 2026 (WIB/UTC).</p>
+</footer>
+</body>
+</html>
